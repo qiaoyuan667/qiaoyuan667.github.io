@@ -39,6 +39,10 @@ The 9 November check reconfirmed all 15 existing citation relationships. A subse
 
 Future discovery passes should explicitly inspect available Google Scholar citing-article lists as leads and include author-hosted and Zenodo papers, without adopting their displayed counts. Preserve the initial audit and record follow-up discoveries separately so an incomplete search is not mistaken for evidence of no new citations.
 
+## Check on 30 November 2026
+
+Ron Keinan and Reut Tsarfaty cite *Last Translation Benchmark* in [Lost in Translation, Found in Other Benchmarks: Cross-Task Transfer for Natural Language Inference](https://arxiv.org/abs/2611.37176). Their [reference list](https://arxiv.org/html/2611.37176v1#bib.bib64) identifies Zouhar et al. (2026) and arXiv:2609.04173. Section 7 cites the work as an example of a human-authored set of difficult translation cases. This brings the verified count for *Last Translation Benchmark* from 5 to 6 and the sum across the six homepage papers from 16 to 17.
+
 ### Pending candidate (not counted)
 
 SquidAgent (arXiv:2610.08647) may cite POLAR-Bench in its NeurIPS camera-ready version. The public arXiv v1 checked on 5 November does not contain the reference. The [NeurIPS entry](https://neurips.cc/virtual/2026/poster/155478) uses the earlier title *Rethinking Parallel Multi-Agent Systems: A Cost-Aware Framework for Efficient Coordination* and links to [OpenReview 5ISO2WDCul](https://openreview.net/forum?id=5ISO2WDCul). Access to the OpenReview PDF was blocked by browser verification / HTTP 403 during this check. Do not add it until the reference is independently verified in the final full text.
