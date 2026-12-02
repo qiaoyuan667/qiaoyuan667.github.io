@@ -63,10 +63,18 @@
     ]
   },
   "near-tied-rankings": {
-    "checkedOn": "2026-11-09",
+    "checkedOn": "2026-12-02",
     "bibtex": "@misc{zheng2026neartiedllmrankingsrobust,\n      title={Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?}, \n      author={Qiaoyuan Zheng and Yiqu Yang},\n      year={2026},\n      eprint={2609.00482},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2609.00482}, \n}",
     "bibtexSource": "https://arxiv.org/bibtex/2609.00482",
     "citingPapers": [
+      {
+        "id": "arxiv:2611.36400",
+        "title": "Which population does a benchmark ranking describe?",
+        "url": "https://arxiv.org/abs/2611.36400",
+        "evidenceUrl": "https://arxiv.org/html/2611.36400v1#bib.bib27",
+        "referenceLabel": "References · no. 27",
+        "verifiedOn": "2026-12-02"
+      },
       {
         "id": "arxiv:2610.16067",
         "title": "When Agent Evaluation Becomes Unreliable: An Empirical Study of Oracle Failures and Configuration-Dependent Measurement in an LLM Agent Benchmark",
@@ -107,10 +115,18 @@
     "citingPapers": []
   },
   "tuple-bench": {
-    "checkedOn": "2026-11-09",
+    "checkedOn": "2026-12-02",
     "bibtex": "@misc{yang2026tuplebenchevaluatingmitigatingprivacyutility,\n      title={TUPLE-Bench: Evaluating and Mitigating Privacy-Utility Trade-offs in Typed Decision Models}, \n      author={Yiqu Yang and Qiaoyuan Zheng and Yang Tian and Yu Fan and Elliott Ash},\n      year={2026},\n      eprint={2610.23668},\n      archivePrefix={arXiv},\n      primaryClass={cs.CR},\n      url={https://arxiv.org/abs/2610.23668}, \n}",
     "bibtexSource": "https://arxiv.org/bibtex/2610.23668",
     "citingPapers": [
+      {
+        "id": "arxiv:2611.38709",
+        "title": "Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond",
+        "url": "https://arxiv.org/abs/2611.38709",
+        "evidenceUrl": "https://arxiv.org/html/2611.38709v1#bib.bib50",
+        "referenceLabel": "References · Yang et al. (2026b)",
+        "verifiedOn": "2026-12-02"
+      },
       {
         "id": "arxiv:2610.35826",
         "title": "Understanding Jev-Style System One Models: Does Structure Reduce Selection Bias?",

@@ -46,3 +46,12 @@ Ron Keinan and Reut Tsarfaty cite *Last Translation Benchmark* in [Lost in Trans
 ### Pending candidate (not counted)
 
 SquidAgent (arXiv:2610.08647) may cite POLAR-Bench in its NeurIPS camera-ready version. The public arXiv v1 checked on 5 November does not contain the reference. The [NeurIPS entry](https://neurips.cc/virtual/2026/poster/155478) uses the earlier title *Rethinking Parallel Multi-Agent Systems: A Cost-Aware Framework for Efficient Coordination* and links to [OpenReview 5ISO2WDCul](https://openreview.net/forum?id=5ISO2WDCul). Access to the OpenReview PDF was blocked by browser verification / HTTP 403 during this check. Do not add it until the reference is independently verified in the final full text.
+
+## Check on 2 December 2026
+
+| Publication | Verified citing papers | New bibliography evidence |
+| --- | ---: | --- |
+| Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition? | 2 → 3 | Justin Li, [Which population does a benchmark ranking describe?](https://arxiv.org/abs/2611.36400). [Reference 27](https://arxiv.org/html/2611.36400v1#bib.bib27) lists Zheng and Yang and arXiv:2609.00482v2. |
+| TUPLE-Bench | 1 → 2 | Bo Li et al., [Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond](https://arxiv.org/abs/2611.38709). [The Yang et al. (2026b) entry](https://arxiv.org/html/2611.38709v1#bib.bib50) lists all five authors and arXiv:2610.23668. |
+
+The verified total across the six homepage papers rose from 17 to 19.
