@@ -55,3 +55,12 @@ SquidAgent (arXiv:2610.08647) may cite POLAR-Bench in its NeurIPS camera-ready v
 | TUPLE-Bench | 1 → 2 | Bo Li et al., [Fast Decisions, Hidden Risks: Measuring the Security Portrait of System One Model Applications from Jev and Beyond](https://arxiv.org/abs/2611.38709). [The Yang et al. (2026b) entry](https://arxiv.org/html/2611.38709v1#bib.bib50) lists all five authors and arXiv:2610.23668. |
 
 The verified total across the six homepage papers rose from 17 to 19.
+
+## Check on 3 December 2026
+
+Two additional papers list Zheng and Yang’s *Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?* (arXiv:2609.00482) in their references.
+
+- Guan-Yuan Chen, Ya-Fen Yeh, and Von-Wun Soo, [Does Adaptive Testing Resist Contamination? An Audit of Two Released LLM Evaluators](https://zenodo.org/records/24697625). [References, PDF p. 19](https://zenodo.org/records/24697625/files/does-adaptive-testing-resist-contamination-v12.pdf#page=19).
+- Sharven Rane, [Lineage Is Not Ability, and Twins Are Not Lineage: Dependence-Aware Differential Item Functioning Across Open Language Model Families](https://zenodo.org/records/24326150). [References, PDF p. 15](https://zenodo.org/records/24326150/files/rane2026_lineage_is_not_ability_preprint.pdf#page=15).
+
+The verified count for this paper rose from 3 to 5. The six homepage papers now have 21 verified citation relationships in total.

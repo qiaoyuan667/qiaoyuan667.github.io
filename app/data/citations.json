@@ -63,10 +63,26 @@
     ]
   },
   "near-tied-rankings": {
-    "checkedOn": "2026-12-02",
+    "checkedOn": "2026-12-03",
     "bibtex": "@misc{zheng2026neartiedllmrankingsrobust,\n      title={Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?}, \n      author={Qiaoyuan Zheng and Yiqu Yang},\n      year={2026},\n      eprint={2609.00482},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2609.00482}, \n}",
     "bibtexSource": "https://arxiv.org/bibtex/2609.00482",
     "citingPapers": [
+      {
+        "id": "zenodo:22709286",
+        "title": "Does Adaptive Testing Resist Contamination? An Audit of Two Released LLM Evaluators",
+        "url": "https://zenodo.org/records/24697625",
+        "evidenceUrl": "https://zenodo.org/records/24697625/files/does-adaptive-testing-resist-contamination-v12.pdf#page=19",
+        "referenceLabel": "References · PDF p. 19",
+        "verifiedOn": "2026-12-03"
+      },
+      {
+        "id": "zenodo:24326149",
+        "title": "Lineage Is Not Ability, and Twins Are Not Lineage: Dependence-Aware Differential Item Functioning Across Open Language Model Families",
+        "url": "https://zenodo.org/records/24326150",
+        "evidenceUrl": "https://zenodo.org/records/24326150/files/rane2026_lineage_is_not_ability_preprint.pdf#page=15",
+        "referenceLabel": "References · PDF p. 15",
+        "verifiedOn": "2026-12-03"
+      },
       {
         "id": "arxiv:2611.36400",
         "title": "Which population does a benchmark ranking describe?",
