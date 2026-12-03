@@ -68,6 +68,14 @@
     "bibtexSource": "https://arxiv.org/bibtex/2609.00482",
     "citingPapers": [
       {
+        "id": "zenodo:24722651",
+        "title": "Count Lineages, Not Checkpoints: LLMs Are Not Independent Test-Takers",
+        "url": "https://zenodo.org/records/24722652",
+        "evidenceUrl": "https://zenodo.org/records/24722652/files/count-lineages.pdf#page=18",
+        "referenceLabel": "References · PDF p. 18",
+        "verifiedOn": "2026-12-03"
+      },
+      {
         "id": "zenodo:22709286",
         "title": "Does Adaptive Testing Resist Contamination? An Audit of Two Released LLM Evaluators",
         "url": "https://zenodo.org/records/24697625",

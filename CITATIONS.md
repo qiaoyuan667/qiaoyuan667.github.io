@@ -64,3 +64,5 @@ Two additional papers list Zheng and Yang’s *Are Near-Tied LLM Rankings Robust
 - Sharven Rane, [Lineage Is Not Ability, and Twins Are Not Lineage: Dependence-Aware Differential Item Functioning Across Open Language Model Families](https://zenodo.org/records/24326150). [References, PDF p. 15](https://zenodo.org/records/24326150/files/rane2026_lineage_is_not_ability_preprint.pdf#page=15).
 
 The verified count for this paper rose from 3 to 5. The six homepage papers now have 21 verified citation relationships in total.
+
+A follow-up check found a third citing paper, Pavan Reddy Mogili’s [Count Lineages, Not Checkpoints: LLMs Are Not Independent Test-Takers](https://zenodo.org/records/24722652). The [references on PDF page 18](https://zenodo.org/records/24722652/files/count-lineages.pdf#page=18) list Qiaoyuan Zheng and Yiqu Yang, the full Near-Tied Rankings title, and arXiv:2609.00482. This brings Near-Tied Rankings to 6 and the verified total across the six publications to 22.
