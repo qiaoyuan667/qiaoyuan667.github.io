@@ -1,9 +1,17 @@
 {
   "polar-bench": {
-    "checkedOn": "2026-11-09",
+    "checkedOn": "2026-12-04",
     "bibtex": "@misc{zheng2026polarbenchdiagnosticbenchmarkprivacyutility,\n      title={POLAR-Bench: A Diagnostic Benchmark for Privacy-Utility Trade-offs in LLM Agents}, \n      author={Qiaoyuan Zheng and Yiqu Yang and Qi Gao and Imanol Schlag},\n      year={2026},\n      eprint={2605.19127},\n      archivePrefix={arXiv},\n      primaryClass={cs.AI},\n      url={https://arxiv.org/abs/2605.19127}, \n}",
     "bibtexSource": "https://arxiv.org/bibtex/2605.19127",
     "citingPapers": [
+      {
+        "id": "arxiv:2610.08647",
+        "title": "SquidAgent: Parallelize Wisely, Coordinate Efficiently",
+        "url": "https://openreview.net/forum?id=5ISO2WDCul",
+        "evidenceUrl": "https://openreview.net/pdf?id=5ISO2WDCul#page=17",
+        "referenceLabel": "References · PDF p. 17 · Zheng et al. (2026a)",
+        "verifiedOn": "2026-12-04"
+      },
       {
         "id": "acl:2026.findings-emnlp.2185",
         "title": "CAROB: A Benchmark for Cross-Artifact and Authority-aware Reasoning over Organizational Bundles",
