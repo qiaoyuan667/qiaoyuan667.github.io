@@ -72,3 +72,7 @@ A follow-up check found a third citing paper, Pavan Reddy Mogili’s [Count Line
 The NeurIPS 2026 version of *SquidAgent: Parallelize Wisely, Coordinate Efficiently* lists Qiaoyuan Zheng, Yiqu Yang, Qi Gao, and Imanol Schlag, the full POLAR-Bench title, and arXiv:2605.19127 in the first reference on page 17. Page 30 cites Zheng et al. (2026a) in a discussion of privacy leakage and unauthorized content reuse. [References, PDF p. 17](https://openreview.net/pdf?id=5ISO2WDCul#page=17) · [Discussion, PDF p. 30](https://openreview.net/pdf?id=5ISO2WDCul#page=30)
 
 The conference paper and arXiv:2610.08647 count as one citing work. POLAR-Bench rose from 7 to 8 verified citing papers, bringing the total across the six homepage publications to 23.
+
+## Check on 7 December 2026
+
+Jasper Burns et al. cite POLAR-Bench in *AgentMixerBench*. Their bibliography lists Zheng, Yang, Gao, and Schlag, the full title, and arXiv:2605.19127. POLAR-Bench rose from 8 to 9 verified citing papers, bringing the total across the six homepage publications to 24. [Reference in AgentMixerBench](https://arxiv.org/html/2612.06945v1#bib.bib44)

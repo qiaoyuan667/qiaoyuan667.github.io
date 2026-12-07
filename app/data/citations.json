@@ -1,9 +1,17 @@
 {
   "polar-bench": {
-    "checkedOn": "2026-12-04",
+    "checkedOn": "2026-12-07",
     "bibtex": "@misc{zheng2026polarbenchdiagnosticbenchmarkprivacyutility,\n      title={POLAR-Bench: A Diagnostic Benchmark for Privacy-Utility Trade-offs in LLM Agents}, \n      author={Qiaoyuan Zheng and Yiqu Yang and Qi Gao and Imanol Schlag},\n      year={2026},\n      eprint={2605.19127},\n      archivePrefix={arXiv},\n      primaryClass={cs.AI},\n      url={https://arxiv.org/abs/2605.19127}, \n}",
     "bibtexSource": "https://arxiv.org/bibtex/2605.19127",
     "citingPapers": [
+      {
+        "id": "arxiv:2612.06945",
+        "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
+        "url": "https://arxiv.org/abs/2612.06945",
+        "evidenceUrl": "https://arxiv.org/html/2612.06945v1#bib.bib44",
+        "referenceLabel": "References · Zheng et al. (2026)",
+        "verifiedOn": "2026-12-07"
+      },
       {
         "id": "arxiv:2610.08647",
         "title": "SquidAgent: Parallelize Wisely, Coordinate Efficiently",
