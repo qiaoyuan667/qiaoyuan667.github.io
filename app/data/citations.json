@@ -149,10 +149,19 @@
     ]
   },
   "skilleval": {
-    "checkedOn": "2026-11-09",
+    "checkedOn": "2026-12-10",
     "bibtex": "@misc{arda2026skillevallearninginterpretableability,\n      title={SkillEval: Learning Interpretable Ability Profiles of LLMs via Cognitive Diagnosis Models}, \n      author={Berke Arda and Peng Cui and Qiaoyuan Zheng and Rudolf Debelak and Mubashara Akhtar and Mrinmaya Sachan},\n      year={2026},\n      eprint={2610.28767},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2610.28767}, \n}",
     "bibtexSource": "https://arxiv.org/bibtex/2610.28767",
-    "citingPapers": []
+    "citingPapers": [
+      {
+        "id": "arxiv:2612.12011",
+        "title": "Hierarchical Capability Diagnosis: Threshold-Free Diagnosis of Multimodal LLMs from a Single Image",
+        "url": "https://arxiv.org/abs/2612.12011",
+        "evidenceUrl": "https://arxiv.org/html/2612.12011v1#bib.bib2",
+        "referenceLabel": "References · Arda et al. (2026)",
+        "verifiedOn": "2026-12-10"
+      }
+    ]
   },
   "tuple-bench": {
     "checkedOn": "2026-12-02",

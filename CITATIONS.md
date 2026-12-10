@@ -76,3 +76,7 @@ The conference paper and arXiv:2610.08647 count as one citing work. POLAR-Bench 
 ## Check on 7 December 2026
 
 Jasper Burns et al. cite POLAR-Bench in *AgentMixerBench*. Their bibliography lists Zheng, Yang, Gao, and Schlag, the full title, and arXiv:2605.19127. POLAR-Bench rose from 8 to 9 verified citing papers, bringing the total across the six homepage publications to 24. [Reference in AgentMixerBench](https://arxiv.org/html/2612.06945v1#bib.bib44)
+
+## Check on 10 December 2026
+
+Bhrij Patel and colleagues cite *SkillEval* in [Hierarchical Capability Diagnosis](https://arxiv.org/abs/2612.12011). The [Arda et al. (2026) entry](https://arxiv.org/html/2612.12011v1#bib.bib2) lists the full title, all six authors, and arXiv:2610.28767. This is the first verified citing paper for *SkillEval*, bringing the sum across the six homepage papers from 24 to 25.
