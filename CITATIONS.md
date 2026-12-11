@@ -80,3 +80,7 @@ Jasper Burns et al. cite POLAR-Bench in *AgentMixerBench*. Their bibliography li
 ## Check on 10 December 2026
 
 Bhrij Patel and colleagues cite *SkillEval* in [Hierarchical Capability Diagnosis](https://arxiv.org/abs/2612.12011). The [Arda et al. (2026) entry](https://arxiv.org/html/2612.12011v1#bib.bib2) lists the full title, all six authors, and arXiv:2610.28767. This is the first verified citing paper for *SkillEval*, bringing the sum across the six homepage papers from 24 to 25.
+
+## Check on 11 December 2026
+
+Dorothée Behr and Ulrike Efu Nkong cite *Last Translation Benchmark* in version 2.0 of their [GESIS guide to questionnaire translation](https://doi.org/10.15465/gesis-sg_043_v2). The last entry on [PDF page 26](https://www.gesis.org/fileadmin/upload/microsites/gesis-guides/Survey_Guides/PDFs_Guidelines/Behr_EfuNkong_2026_Questionnaire_Translation_G_043_v2.0.pdf#page=26) lists Zouhar et al. (2026), the title, arXiv:2609.04173, and DOI 10.48550/arXiv.2609.04173. This brings the verified count for *Last Translation Benchmark* from 6 to 7 and the total across the six homepage papers from 25 to 26.
