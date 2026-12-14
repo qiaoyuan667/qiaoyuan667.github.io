@@ -84,3 +84,7 @@ Bhrij Patel and colleagues cite *SkillEval* in [Hierarchical Capability Diagnosi
 ## Check on 11 December 2026
 
 Dorothée Behr and Ulrike Efu Nkong cite *Last Translation Benchmark* in version 2.0 of their [GESIS guide to questionnaire translation](https://doi.org/10.15465/gesis-sg_043_v2). The last entry on [PDF page 26](https://www.gesis.org/fileadmin/upload/microsites/gesis-guides/Survey_Guides/PDFs_Guidelines/Behr_EfuNkong_2026_Questionnaire_Translation_G_043_v2.0.pdf#page=26) lists Zouhar et al. (2026), the title, arXiv:2609.04173, and DOI 10.48550/arXiv.2609.04173. This brings the verified count for *Last Translation Benchmark* from 6 to 7 and the total across the six homepage papers from 25 to 26.
+
+## Check on 14 December 2026
+
+Yi-Kai Yang and colleagues cite POLAR-Bench in *Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation*. Reference [9] lists Zheng, Yang, Gao, and Schlag, the full title, and arXiv:2605.19127. POLAR-Bench rose from 9 to 10 verified citing papers, bringing the total across the six homepage papers from 26 to 27. [Reference 9 in the full text](https://arxiv.org/html/2612.18837v1#bib.bib16)

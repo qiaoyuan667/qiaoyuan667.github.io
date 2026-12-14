@@ -1,9 +1,17 @@
 {
   "polar-bench": {
-    "checkedOn": "2026-12-07",
+    "checkedOn": "2026-12-14",
     "bibtex": "@misc{zheng2026polarbenchdiagnosticbenchmarkprivacyutility,\n      title={POLAR-Bench: A Diagnostic Benchmark for Privacy-Utility Trade-offs in LLM Agents}, \n      author={Qiaoyuan Zheng and Yiqu Yang and Qi Gao and Imanol Schlag},\n      year={2026},\n      eprint={2605.19127},\n      archivePrefix={arXiv},\n      primaryClass={cs.AI},\n      url={https://arxiv.org/abs/2605.19127}, \n}",
     "bibtexSource": "https://arxiv.org/bibtex/2605.19127",
     "citingPapers": [
+      {
+        "id": "arxiv:2612.18837",
+        "title": "Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation",
+        "url": "https://arxiv.org/abs/2612.18837",
+        "evidenceUrl": "https://arxiv.org/html/2612.18837v1#bib.bib16",
+        "referenceLabel": "References · [9] · Zheng et al. (2026)",
+        "verifiedOn": "2026-12-14"
+      },
       {
         "id": "arxiv:2612.06945",
         "title": "AgentMixerBench: Characterizing Privacy-Utility Tradeoffs in Open-Ended Multi-Agent Ecosystems",
