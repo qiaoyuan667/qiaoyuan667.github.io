@@ -88,3 +88,7 @@ Dorothée Behr and Ulrike Efu Nkong cite *Last Translation Benchmark* in version
 ## Check on 14 December 2026
 
 Yi-Kai Yang and colleagues cite POLAR-Bench in *Distinguishing Abstraction from Withholding in LLM Agent Privacy Evaluation*. Reference [9] lists Zheng, Yang, Gao, and Schlag, the full title, and arXiv:2605.19127. POLAR-Bench rose from 9 to 10 verified citing papers, bringing the total across the six homepage papers from 26 to 27. [Reference 9 in the full text](https://arxiv.org/html/2612.18837v1#bib.bib16)
+
+## Check on 17 December 2026
+
+Abhay Mettu’s November paper [Benchmarks Are Measurement Instruments](https://www.abhaymettu.com/research/benchmeasure/) cites *Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?* [Reference 41 on PDF page 12](https://raw.githubusercontent.com/abhaymettu/benchmeasure/c70ce0da5f7e1de61027169202bb38ea2423f3dc/paper/benchmeasure.pdf#page=12) lists Qiaoyuan Zheng, Yiqu Yang and the full title. The [paper’s bibliography source](https://github.com/abhaymettu/benchmeasure/blob/c70ce0da5f7e1de61027169202bb38ea2423f3dc/paper/refs.bib#L151-L157) confirms arXiv:2609.00482. This brings the verified count for Near-Tied Rankings from 6 to 7 and the total across the six homepage papers from 27 to 28.

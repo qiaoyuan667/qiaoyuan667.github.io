@@ -87,10 +87,18 @@
     ]
   },
   "near-tied-rankings": {
-    "checkedOn": "2026-12-03",
+    "checkedOn": "2026-12-17",
     "bibtex": "@misc{zheng2026neartiedllmrankingsrobust,\n      title={Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?}, \n      author={Qiaoyuan Zheng and Yiqu Yang},\n      year={2026},\n      eprint={2609.00482},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2609.00482}, \n}",
     "bibtexSource": "https://arxiv.org/bibtex/2609.00482",
     "citingPapers": [
+      {
+        "id": "github:abhaymettu/benchmeasure",
+        "title": "Benchmarks Are Measurement Instruments: Reliability, Invariance and Validity Ceilings for LLM and Agent Evaluation",
+        "url": "https://www.abhaymettu.com/research/benchmeasure/",
+        "evidenceUrl": "https://raw.githubusercontent.com/abhaymettu/benchmeasure/c70ce0da5f7e1de61027169202bb38ea2423f3dc/paper/benchmeasure.pdf#page=12",
+        "referenceLabel": "References · no. 41 · PDF p. 12",
+        "verifiedOn": "2026-12-17"
+      },
       {
         "id": "zenodo:24722651",
         "title": "Count Lineages, Not Checkpoints: LLMs Are Not Independent Test-Takers",
