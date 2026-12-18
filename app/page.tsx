@@ -37,7 +37,7 @@ const papers = [
     citation: citations['near-tied-rankings'],
     title: 'Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?',
     authors: 'Qiaoyuan Zheng, Yiqu Yang',
-    status: 'NeurIPS 2026 TAE Workshop.',
+    status: 'ICLR 2027.',
     summary: 'We study the robustness of near-tied LLM rankings across five benchmarks using item response theory and differential item functioning, with owner-disjoint evaluation folds and matched-random controls.',
     url: 'https://arxiv.org/abs/2609.00482',
     links: [
