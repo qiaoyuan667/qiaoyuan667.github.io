@@ -1,9 +1,17 @@
 {
   "polar-bench": {
-    "checkedOn": "2026-12-18",
+    "checkedOn": "2026-12-25",
     "bibtex": "@misc{zheng2026polarbenchdiagnosticbenchmarkprivacyutility,\n      title={POLAR-Bench: A Diagnostic Benchmark for Privacy-Utility Trade-offs in LLM Agents}, \n      author={Qiaoyuan Zheng and Yiqu Yang and Qi Gao and Imanol Schlag},\n      year={2026},\n      eprint={2605.19127},\n      archivePrefix={arXiv},\n      primaryClass={cs.AI},\n      url={https://arxiv.org/abs/2605.19127}, \n}",
     "bibtexSource": "https://arxiv.org/bibtex/2605.19127",
     "citingPapers": [
+      {
+        "id": "arxiv:2612.40465",
+        "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+        "url": "https://arxiv.org/abs/2612.40465",
+        "evidenceUrl": "https://arxiv.org/html/2612.40465v1#bib.bib53",
+        "referenceLabel": "References · Zheng et al. (2026)",
+        "verifiedOn": "2026-12-25"
+      },
       {
         "id": "arxiv:2612.26529",
         "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
