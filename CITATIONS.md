@@ -100,3 +100,7 @@ Vadim Liventsev and colleagues include POLAR-Bench in the [benchmark catalogue](
 ## Check on 25 December 2026
 
 Haotian Chen cites POLAR-Bench in [Auth2State](https://arxiv.org/abs/2612.40465). The [Zheng et al. (2026) entry](https://arxiv.org/html/2612.40465v1#bib.bib53) on [PDF page 11](https://arxiv.org/pdf/2612.40465v1#page=11) lists the full title and all four authors and links to the [conference version](https://openreview.net/forum?id=Y4sDfO3t6Q). The [NeurIPS listing](https://neurips.cc/virtual/2026/poster/139312) links to the [project page](https://qiaoyuan-zheng.com/POLAR-Bench/), which identifies [arXiv:2605.19127](https://arxiv.org/abs/2605.19127). This raises the verified count for POLAR-Bench from 11 to 12 and the total across the six homepage papers from 29 to 30.
+
+## Check on 29 December 2026
+
+Minghao Wu and colleagues cite Last Translation Benchmark in [MT-Marathon](https://arxiv.org/abs/2612.44844). The [Zouhar et al. (2026) reference](https://arxiv.org/html/2612.44844v1#bib.bib19) on [PDF page 10](https://arxiv.org/pdf/2612.44844v1#page=10) lists the title, authors and arXiv:2609.04173v2. This raises the verified count for Last Translation Benchmark from 7 to 8 and the total across the six homepage papers from 30 to 31.
