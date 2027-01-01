@@ -103,10 +103,18 @@
     ]
   },
   "near-tied-rankings": {
-    "checkedOn": "2026-12-17",
+    "checkedOn": "2027-01-01",
     "bibtex": "@misc{zheng2026neartiedllmrankingsrobust,\n      title={Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?}, \n      author={Qiaoyuan Zheng and Yiqu Yang},\n      year={2026},\n      eprint={2609.00482},\n      archivePrefix={arXiv},\n      primaryClass={cs.CL},\n      url={https://arxiv.org/abs/2609.00482}, \n}",
     "bibtexSource": "https://arxiv.org/bibtex/2609.00482",
     "citingPapers": [
+      {
+        "id": "zenodo:25784734",
+        "title": "Same Leaderboard, Different Winners: How Much Evidence Is Enough?",
+        "url": "https://zenodo.org/records/25784735",
+        "evidenceUrl": "https://zenodo.org/records/25784735/files/Preprint.pdf#page=13",
+        "referenceLabel": "References · no. 77 · PDF p. 13",
+        "verifiedOn": "2027-01-01"
+      },
       {
         "id": "github:abhaymettu/benchmeasure",
         "title": "Benchmarks Are Measurement Instruments: Reliability, Invariance and Validity Ceilings for LLM and Agent Evaluation",

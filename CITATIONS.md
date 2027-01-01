@@ -104,3 +104,7 @@ Haotian Chen cites POLAR-Bench in [Auth2State](https://arxiv.org/abs/2612.40465)
 ## Check on 29 December 2026
 
 Minghao Wu and colleagues cite Last Translation Benchmark in [MT-Marathon](https://arxiv.org/abs/2612.44844). The [Zouhar et al. (2026) reference](https://arxiv.org/html/2612.44844v1#bib.bib19) on [PDF page 10](https://arxiv.org/pdf/2612.44844v1#page=10) lists the title, authors and arXiv:2609.04173v2. This raises the verified count for Last Translation Benchmark from 7 to 8 and the total across the six homepage papers from 30 to 31.
+
+## Check on 1 January 2027
+
+Yuxing Han cites *Are Near-Tied LLM Rankings Robust to Family-DIF-Guided Benchmark Recomposition?* in the 30 December 2026 Zenodo preprint [Same Leaderboard, Different Winners: How Much Evidence Is Enough?](https://zenodo.org/records/25784735). [Reference 77 on PDF page 13](https://zenodo.org/records/25784735/files/Preprint.pdf#page=13) lists Qiaoyuan Zheng and Yiqu Yang, the full title and arXiv:2609.00482. Zenodo concept ID 25784734 identifies the work across versions. The verified count for Near-Tied Rankings rose from 7 to 8 and the total across the six homepage papers from 31 to 32.
